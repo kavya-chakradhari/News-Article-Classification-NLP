@@ -1,4 +1,8 @@
-const API_BASE = (import.meta.env.VITE_API_BASE_URL || '').replace(/\/+$/, '')
+const DEFAULT_BACKEND_URL = 'https://news-article-classification-nlp-5svw.onrender.com'
+const API_BASE = (
+  import.meta.env.VITE_API_BASE_URL ||
+  (import.meta.env.PROD ? DEFAULT_BACKEND_URL : '')
+).replace(/\/+$/, '')
 
 async function parseErrorResponse(response) {
   try {

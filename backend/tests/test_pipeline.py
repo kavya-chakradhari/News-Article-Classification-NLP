@@ -114,8 +114,15 @@ def api_client():
 
 
 def test_health_endpoint(api_client: TestClient):
-    resp = api_client.get("/api/health")
+    resp = api_client.get(
+        "/api/health",
+        headers={"Origin": "https://news-article-classification-nlp.vercel.app"},
+    )
     assert resp.status_code == 200
+    assert (
+        resp.headers.get("access-control-allow-origin")
+        == "https://news-article-classification-nlp.vercel.app"
+    )
     data = resp.json()
     assert data["status"] == "ok"
     assert len(data["categories"]) == 10
