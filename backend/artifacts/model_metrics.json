@@ -1,0 +1,42 @@
+{
+  "default_model": "linear_svm",
+  "categories": [
+    "BUSINESS",
+    "ENTERTAINMENT",
+    "FOOD & DRINK",
+    "PARENTING",
+    "POLITICS",
+    "SPORTS",
+    "STYLE & BEAUTY",
+    "TRAVEL",
+    "WELLNESS",
+    "WORLD NEWS"
+  ],
+  "dataset_rows": 47332,
+  "train_rows": 37865,
+  "test_rows": 9467,
+  "trained_at": "2026-12-01T06:56:40.507636+00:00",
+  "models": {
+    "linear_svm": {
+      "label": "Linear SVM (Calibrated)",
+      "accuracy": 0.8185,
+      "macro_f1": 0.8175,
+      "weighted_f1": 0.818,
+      "train_time_seconds": 19.03
+    },
+    "logistic_regression": {
+      "label": "Logistic Regression",
+      "accuracy": 0.8134,
+      "macro_f1": 0.8126,
+      "weighted_f1": 0.8131,
+      "train_time_seconds": 9.82
+    },
+    "naive_bayes": {
+      "label": "Multinomial Naive Bayes",
+      "accuracy": 0.8003,
+      "macro_f1": 0.799,
+      "weighted_f1": 0.7999,
+      "train_time_seconds": 0.45
+    }
+  }
+}
